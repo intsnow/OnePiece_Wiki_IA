@@ -1,0 +1,15 @@
+# Ambientes virtuais
+.venv/
+venv/
+
+# Cache do Python
+**/__pycache__/
+*.pyc
+
+# Banco de dados SQLite local
+*.db
+db_configs/database.db
+
+# Configurações do VS Code/IDE (opcional)
+.vscode/
+.DS_Store

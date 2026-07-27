@@ -1,0 +1,16 @@
+DROP TABLE IF EXISTS Conversa;
+DROP TABLE IF EXISTS Resposta;
+
+CREATE TABLE IF NOT EXISTS Conversa (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    data_hora DATETIME,
+    nome TEXT    
+);
+
+CREATE TABLE IF NOT EXISTS Resposta (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_conversa INTEGER, 
+    data_hora DATETIME,
+    FOREIGN KEY (id_conversa) REFERENCES Conversa(id)
+);
+
